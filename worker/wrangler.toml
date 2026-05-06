@@ -1,0 +1,11 @@
+name = "futbolmas-comercial-api"
+main = "index.js"
+compatibility_date = "2024-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "futbolmas-comercial"
+database_id = "b9ca114c-43f8-4f7c-8af7-452c5c1f6fa4"
+
+[vars]
+SETUP_SECRET = "change-this-secret"
